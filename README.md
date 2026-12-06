@@ -13,7 +13,7 @@ I enjoy creating systems that solve real problems in **education**, **productivi
 
 ###
 
-- Computer Science student at the **Faculty of Computers and Information, Minia University** (GPA 3.4/4.0)
+- Computer Science student at the **Faculty of Computers and Information, Minia University**
 - Focused on **Data Analysis & Business Intelligence** — cleaning, modeling, and visualizing data.
 - Comfortable across the full data lifecycle: SQL data warehousing, Python/ETL, ML modeling, interactive dashboards
 - Currently learning **Machine Learning**: evaluating models with Scikit-learn (Logistic Regression, XGBoost), feature engineering, and ROC-AUC/accuracy evaluation
